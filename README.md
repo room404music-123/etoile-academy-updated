@@ -1,11 +1,6 @@
-<div align="center">
+# Étoile Academy — 星を育てる学園
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+アイドルをそばで支える妖精として、7日後の最終オーディションを目指す育成ゲーム。
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+- ゲーム本体：`index.html`
+- GitHub Pages で公開する際は `Settings → Pages` から `main` / `/ (root)` を選択してください。
